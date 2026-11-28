@@ -12,8 +12,7 @@ A brand new way to play Minecraft.
 Support for [Horizon](https://github.com/horizon-rust/horizon) is being added
 gradually and is **still very experimental**. Vanilla Minecraft comes first:
 every change in this fork must preserve vanilla behaviour before it adds
-Horizon compatibility. This line contains **no performance optimisations** —
-tick throttling, reduced display counts and other A/B experiments are kept out.
+Horizon compatibility.
 
 ## Supported versions
 
