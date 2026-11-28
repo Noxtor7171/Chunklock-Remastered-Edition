@@ -1,6 +1,6 @@
 # Chunklock Remastered Edition
 
-![Chunklock Remastered Edition](pack.png)
+![Chunklock Remastered Edition](https://github.com/Noxtor7171/Chunklock-Remastered-Edition/raw/refs/heads/main/pack.png)
 
 > **Unofficial fork.** This is not the official Chunklock project and is not
 > endorsed by its authors. It is based on
