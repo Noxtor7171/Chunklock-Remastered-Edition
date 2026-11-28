@@ -14,7 +14,9 @@ following substantive changes were made in later commits:
   * new 26.x items/blocks loot table added to every biome;
   * Dappled Forest unlock table with poplar wood and shelf mushroom.
 
-No performance optimisations are included in this line.
+The README uses a colour-corrected derivative of the upstream Chunklock
+logo (docs/assets/logo_chunklock_re.png). The original logo belongs to
+Delta Lore & Quillbee and is credited there.
 
 Delta Lore & Quillbee do not endorse or sponsor this fork. The original
 project name and branding remain theirs; this fork uses its own name.

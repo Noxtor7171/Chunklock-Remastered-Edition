@@ -21,9 +21,14 @@ targeted: the upstream Chunklock release already serves 1.20.x / 1.21.x, and
 this fork's whole purpose is 26.x content plus Horizon compatibility. Splitting
 effort across versions we cannot test would only add risk.
 
-## Original description (preserved from the upstream Modrinth page)
+## Original description (from the upstream Modrinth page)
 
-![Chunklock Logo](https://cdn.modrinth.com/data/Z5JdfNas/images/030d36916263adfbc920ee5fbf904bb773eff044.png)
+![Chunklock Remastered logo](https://github.com/Noxtor7171/Chunklock-Remastered-Edition/raw/refs/heads/main/docs/assets/logo_chunklock_re.png)
+
+The logo here is a colour-corrected derivative of the upstream
+[Chunklock logo](https://cdn.modrinth.com/data/Z5JdfNas/images/030d36916263adfbc920ee5fbf904bb773eff044.png)
+made for this unofficial fork. The original remains the property of Delta
+Lore & Quillbee.
 
 # A Brand New Way to Play Minecraft
 
