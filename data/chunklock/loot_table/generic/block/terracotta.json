@@ -4,12 +4,12 @@
         "rolls": 1,
         "entries": [
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 1000,
             "name": "minecraft:terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -18,12 +18,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 100,
             "name": "minecraft:red_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -32,12 +32,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 10,
             "name": "minecraft:blue_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -46,12 +46,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 10,
             "name": "minecraft:cyan_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -60,12 +60,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 100,
             "name": "minecraft:gray_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -74,12 +74,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 10,
             "name": "minecraft:lime_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -88,12 +88,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 10,
             "name": "minecraft:pink_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -102,12 +102,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 10,
             "name": "minecraft:black_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -116,12 +116,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 100,
             "name": "minecraft:brown_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -130,12 +130,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 10,
             "name": "minecraft:green_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -144,12 +144,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 100,
             "name": "minecraft:white_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -158,12 +158,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 100,
             "name": "minecraft:orange_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -172,12 +172,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 10,
             "name": "minecraft:purple_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -186,12 +186,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 100,
             "name": "minecraft:yellow_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -200,12 +200,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 10,
             "name": "minecraft:magenta_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -214,12 +214,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:red_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -228,12 +228,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:blue_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -242,12 +242,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:cyan_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -256,12 +256,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:gray_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -270,12 +270,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:lime_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -284,12 +284,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:pink_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -298,12 +298,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:black_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -312,12 +312,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:brown_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -326,12 +326,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:green_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -340,12 +340,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:white_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -354,12 +354,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:orange_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -368,12 +368,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:purple_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -382,12 +382,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:yellow_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2
@@ -396,12 +396,12 @@
             ]
           },
           {
-            "type": "item",
+            "type": "minecraft:item",
             "weight": 5,
             "name": "minecraft:magenta_glazed_terracotta",
             "functions": [
               {
-                "function": "set_count",
+                "function": "minecraft:set_count",
                 "count": {
                   "min": 1,
                   "max": 2

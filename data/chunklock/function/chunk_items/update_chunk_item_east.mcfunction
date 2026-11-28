@@ -7,4 +7,5 @@
 data modify entity @e[limit=1,tag=chunkUnlockItemTypeDisplay,tag=chunkSideEast,dx=15,dy=383,dz=15] item set from entity @s data.source
 
 # Update the item count
-execute as @e[tag=chunkUnlockItemCountDisplay,tag=chunkSideEast,dx=15,dy=383,dz=15] run data modify entity @s text set value {score:{name:"@e[type=minecraft:marker,tag=chunkMarker,tag=locked,sort=nearest,limit=1,y=80]",objective:"ChunklockChunkItemCount"}}
+execute as @e[tag=chunkUnlockItemCountDisplay,tag=chunkSideEast] store result storage chunklock:count count int 1 run scoreboard players get @e[type=minecraft:marker,tag=chunkMarker,tag=locked,sort=nearest,limit=1,y=80] ChunklockChunkItemCount
+execute as @e[tag=chunkUnlockItemCountDisplay,tag=chunkSideEast] run function chunklock:chunk_items/set_count_text with storage chunklock:count
