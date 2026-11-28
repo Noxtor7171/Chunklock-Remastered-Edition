@@ -1,0 +1,36 @@
+{
+  "parent": "chunklock:main/chunks_unlocked_4",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_block"
+    },
+    "title": {
+      "text": "Chunk Legend"
+    },
+    "description": {
+      "text": "Unlock 512 chunks"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "chunksUnlocked": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_scores",
+              "entity": "this",
+              "scores": {
+                "ChunklockTotalUnlockedChunks": {
+                  "min": 512
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

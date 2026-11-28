@@ -1,0 +1,20 @@
+Chunklock — Horizon Edition
+===========================
+
+This project is a derivative work of **Chunklock** by Delta Lore & Quillbee,
+published at https://modrinth.com/datapack/chunklock and licensed under the
+Apache License, Version 2.0.
+
+The upstream datapack files were imported verbatim in the first commit. The
+following substantive changes were made in later commits:
+
+  * loot ids namespaced for Horizon's strict codec;
+  * display view_range increased so icons remain visible;
+  * chunk counters switched to a literal-number macro;
+  * new 26.x items/blocks loot table added to every biome;
+  * Dappled Forest unlock table with poplar wood and shelf mushroom.
+
+No performance optimisations are included in this line.
+
+Delta Lore & Quillbee do not endorse or sponsor this fork. The original
+project name and branding remain theirs; this fork uses its own name.

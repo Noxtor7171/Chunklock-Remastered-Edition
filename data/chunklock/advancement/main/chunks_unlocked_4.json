@@ -1,0 +1,36 @@
+{
+  "parent": "chunklock:main/chunks_unlocked_3",
+  "display": {
+    "icon": {
+      "id": "minecraft:gold_block"
+    },
+    "title": {
+      "text": "Chunk Master"
+    },
+    "description": {
+      "text": "Unlock 256 chunks"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "chunksUnlocked": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_scores",
+              "entity": "this",
+              "scores": {
+                "ChunklockTotalUnlockedChunks": {
+                  "min": 256
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
