@@ -1,5 +1,7 @@
 # Chunklock Remastered Edition
 
+![Chunklock Remastered Edition](pack.png)
+
 > **Unofficial fork.** This is not the official Chunklock project and is not
 > endorsed by its authors. It is based on
 > [Chunklock](https://modrinth.com/datapack/chunklock) by **Delta Lore &
