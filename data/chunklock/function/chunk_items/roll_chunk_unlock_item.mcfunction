@@ -13,6 +13,7 @@ execute if biome ~ ~ ~ birch_forest run loot replace entity @s weapon.mainhand l
 execute if biome ~ ~ ~ cherry_grove run loot replace entity @s weapon.mainhand loot chunklock:biome/cherry_grove
 execute if biome ~ ~ ~ cold_ocean run loot replace entity @s weapon.mainhand loot chunklock:biome/cold_ocean
 execute if biome ~ ~ ~ crimson_forest run loot replace entity @s weapon.mainhand loot chunklock:biome/crimson_forest
+execute if biome ~ ~ ~ dappled_forest run loot replace entity @s weapon.mainhand loot chunklock:biome/dappled_forest
 execute if biome ~ ~ ~ dark_forest run loot replace entity @s weapon.mainhand loot chunklock:biome/dark_forest
 execute if biome ~ ~ ~ deep_cold_ocean run loot replace entity @s weapon.mainhand loot chunklock:biome/deep_cold_ocean
 # TODO: LOW - better implement deep dark loot table
