@@ -1,20 +1,25 @@
 {
-    "pools": [
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
         {
-            "rolls": 1,
-            "entries": [
-                {
-                    "type": "minecraft:loot_table",
-                    "weight": 5,
-                    "value": "chunklock:generic/dimension/the_end",
-                    "functions": [
-                        {
-                            "function": "minecraft:set_count",
-                            "count": 1
-                        }
-                    ]
-                }
-            ]
+          "type": "minecraft:loot_table",
+          "weight": 5,
+          "value": "chunklock:generic/dimension/the_end",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 10,
+          "value": "chunklock:generic/block/new_versions"
         }
-    ]
+      ]
+    }
+  ]
 }

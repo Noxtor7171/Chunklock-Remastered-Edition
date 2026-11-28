@@ -16,6 +16,11 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 10,
+          "value": "chunklock:generic/block/new_versions"
         }
       ]
     }
