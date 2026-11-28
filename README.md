@@ -103,22 +103,25 @@ Applied as separate commits, in order, after the verbatim upstream import:
 3. **Dappled Forest** — its own unlock table with poplar wood and shelf
    mushroom, plus the matching roll line.
 
-Vanilla loot logic is otherwise untouched: no count rewrites, no loot-dialect
-migration and no tick/display throttling.
+The compat-only build keeps vanilla loot logic untouched: no count rewrites,
+no loot-dialect migration and no tick/display throttling.
 
 ## Which zip to use
 
 Both are Minecraft 26.3 datapacks using the vanilla pack format `[121,0]`.
 
-- **`dist/chunklock-remastered-26.3-play.zip`** — the practical build for
+- **`chunklock-remastered-26.3-play.zip`** — the practical build for
   playing. It has the same compatibility fixes plus three optimisations: a
   16-tick throttle for the heavy section, 3/3/2 stacked block displays instead
   of 6/5/3, and unlock-item displays following the player every tick. On
   Horizon this measured about **18.65 ms** instead of 26.5 ms after 11 unlocked
   chunks.
-- **`dist/chunklock-remastered-26.3-compat.zip`** — the compat-only build.
-  Upstream `..3` tick counter, all 14 original block displays, no
-  optimisations. Use it when vanilla fidelity matters more than tick cost.
+- **`chunklock-remastered-26.3-compat.zip`** — the compat-only build. It keeps
+  the upstream schedule: the heavy section runs every 4 ticks
+  (`ChunklockTickCounter matches ..3` in `tick.mcfunction`), and locked chunks
+  use all 14 original stacked `block_display` entities (6 in the Overworld,
+  5 in the Nether, 3 in the End). No optimisations. Use it when vanilla
+  fidelity matters more than tick cost.
 
 The unpacked source in this repository is what `./build.sh` packages as the
 compat zip; `tools/` holds the scripts that generated each step so all changes
