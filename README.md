@@ -1,4 +1,4 @@
-# Chunklock — [Horizon](https://github.com/horizon-rust/horizon) Edition
+# Chunklock Remastered Edition
 
 > **Unofficial fork.** This is not the official Chunklock project and is not
 > endorsed by its authors. It is based on
@@ -106,7 +106,7 @@ migration and no tick/display throttling.
 ./build.sh
 ```
 
-produces `dist/hvanilla-26.3-compat.zip`. The unpacked source in this repository
+produces `dist/chunklock-remastered-26.3-compat.zip`. The unpacked source in this repository
 is what is packaged; `tools/` holds the scripts that generated each step so the
 changes remain inspectable.
 
