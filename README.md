@@ -100,15 +100,24 @@ Applied as separate commits, in order, after the verbatim upstream import:
 Vanilla loot logic is otherwise untouched: no count rewrites, no loot-dialect
 migration and no tick/display throttling.
 
-## Building the zip
+## Which zip to use
 
-```sh
-./build.sh
-```
+Both are Minecraft 26.3 datapacks using the vanilla pack format `[121,0]`.
 
-produces `dist/chunklock-remastered-26.3-compat.zip`. The unpacked source in this repository
-is what is packaged; `tools/` holds the scripts that generated each step so the
-changes remain inspectable.
+- **`dist/chunklock-remastered-26.3-play.zip`** — the practical build for
+  playing. It has the same compatibility fixes plus three optimisations: a
+  16-tick throttle for the heavy section, 3/3/2 stacked block displays instead
+  of 6/5/3, and unlock-item displays following the player every tick. On
+  Horizon this measured about **18.65 ms** instead of 26.5 ms after 11 unlocked
+  chunks.
+- **`dist/chunklock-remastered-26.3-compat.zip`** — the compat-only build.
+  Upstream `..3` tick counter, all 14 original block displays, no
+  optimisations. Use it when vanilla fidelity matters more than tick cost.
+
+The unpacked source in this repository is what `./build.sh` packages as the
+compat zip; `tools/` holds the scripts that generated each step so all changes
+remain inspectable. The play zip is the earlier A/B build kept as the
+ready-to-use alternate.
 
 ## Licence
 
