@@ -1,7 +1,5 @@
 # Chunklock Remastered Edition
 
-<img align="right" src="pack.png" alt="Chunklock Remastered Edition" title="Chunklock Remastered Edition" height="72" />
-
 ![Chunklock Remastered Edition](https://github.com/Noxtor7171/Chunklock-Remastered-Edition/raw/refs/heads/main/pack.png)
 
 > **Unofficial fork.** This is not the official Chunklock project and is not
