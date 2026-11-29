@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 mkdir -p dist
 rm -f dist/chunklock-remastered-26.3-compat.zip
 find . -path ./.git -prune -o -path ./tools -prune -o -path ./dist -prune -o \
-  -type f ! -name build.sh ! -name LICENSE ! -name NOTICE ! -name README.md -print \
+  -type f ! -name build.sh ! -name LICENSE ! -name NOTICE ! -name README.md ! -name pack.png -print \
   | sed 's#^\./##' | LC_ALL=C sort > /tmp/chunklock-remastered-files.txt
 python3 - <<'PY'
 import zipfile

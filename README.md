@@ -125,8 +125,9 @@ Both are Minecraft 26.3 datapacks using the vanilla pack format `[121,0]`.
   5 in the Nether, 3 in the End). No optimisations. Use it when vanilla
   fidelity matters more than tick cost.
 
-The unpacked source in this repository is what `./build.sh` packages as the
-compat zip; `tools/` holds the scripts that generated each step so all changes
+`pack.png` is kept here only for the icon shown above and is excluded from
+the zips. The unpacked source in this repository is what `./build.sh` packages
+as the compat zip; `tools/` holds the scripts that generated each step so all changes
 remain inspectable. The play zip is the earlier A/B build kept as the
 ready-to-use alternate.
 
